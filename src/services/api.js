@@ -2,7 +2,9 @@
 import axios from "axios";
 
 // Base URL for backend API
-const API_URL = "http://localhost:5000/api";
+const API_URL =
+    import.meta.env.VITE_API_URL ||
+    "https://rti-request-tracking-system-backend.onrender.com/api";
 
 // Create axios instance
 const api = axios.create({
